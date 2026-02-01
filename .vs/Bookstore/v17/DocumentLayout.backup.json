@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\Bookstore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|d:\\c#\\bookstore\\booksstore.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|solutionrelative:booksstore.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|d:\\c#\\bookstore\\booksstore.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|solutionrelative:booksstore.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|d:\\c#\\bookstore\\createorders.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|solutionrelative:createorders.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|d:\\c#\\bookstore\\addbook.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|solutionrelative:addbook.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|d:\\c#\\bookstore\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|d:\\c#\\bookstore\\createorders.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|solutionrelative:createorders.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|d:\\c#\\bookstore\\models\\bookstorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|solutionrelative:models\\bookstorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|d:\\c#\\bookstore\\addbook.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|solutionrelative:addbook.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|d:\\c#\\bookstore\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|d:\\c#\\bookstore\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|solutionrelative:models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|d:\\c#\\bookstore\\models\\buyers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5FF070-5C2F-479A-A40E-3779BD977FFA}|Bookstore.csproj|solutionrelative:models\\buyers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddBook.xaml.cs",
+              "DocumentMoniker": "D:\\C#\\Bookstore\\AddBook.xaml.cs",
+              "RelativeDocumentMoniker": "AddBook.xaml.cs",
+              "ToolTip": "D:\\C#\\Bookstore\\AddBook.xaml.cs",
+              "RelativeToolTip": "AddBook.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T13:17:32.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BooksStore.xaml.cs",
+              "DocumentMoniker": "D:\\C#\\Bookstore\\BooksStore.xaml.cs",
+              "RelativeDocumentMoniker": "BooksStore.xaml.cs",
+              "ToolTip": "D:\\C#\\Bookstore\\BooksStore.xaml.cs",
+              "RelativeToolTip": "BooksStore.xaml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwEUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T12:45:13.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookStoreContext.cs",
+              "DocumentMoniker": "D:\\C#\\Bookstore\\Models\\BookStoreContext.cs",
+              "RelativeDocumentMoniker": "Models\\BookStoreContext.cs",
+              "ToolTip": "D:\\C#\\Bookstore\\Models\\BookStoreContext.cs",
+              "RelativeToolTip": "Models\\BookStoreContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T09:01:36.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\C#\\Bookstore\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\C#\\Bookstore\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T17:08:38.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksStore.xaml",
+              "DocumentMoniker": "D:\\C#\\Bookstore\\BooksStore.xaml",
+              "RelativeDocumentMoniker": "BooksStore.xaml",
+              "ToolTip": "D:\\C#\\Bookstore\\BooksStore.xaml",
+              "RelativeToolTip": "BooksStore.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-31T17:03:59.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "D:\\C#\\Bookstore\\Models\\Orders.cs",
+              "RelativeDocumentMoniker": "Models\\Orders.cs",
+              "ToolTip": "D:\\C#\\Bookstore\\Models\\Orders.cs",
+              "RelativeToolTip": "Models\\Orders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T16:53:22.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateOrders.xaml.cs",
+              "DocumentMoniker": "D:\\C#\\Bookstore\\CreateOrders.xaml.cs",
+              "RelativeDocumentMoniker": "CreateOrders.xaml.cs",
+              "ToolTip": "D:\\C#\\Bookstore\\CreateOrders.xaml.cs",
+              "RelativeToolTip": "CreateOrders.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwCgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T14:16:14.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateOrders.xaml",
+              "DocumentMoniker": "D:\\C#\\Bookstore\\CreateOrders.xaml",
+              "RelativeDocumentMoniker": "CreateOrders.xaml",
+              "ToolTip": "D:\\C#\\Bookstore\\CreateOrders.xaml",
+              "RelativeToolTip": "CreateOrders.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-30T14:03:21.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddBook.xaml",
+              "DocumentMoniker": "D:\\C#\\Bookstore\\AddBook.xaml",
+              "RelativeDocumentMoniker": "AddBook.xaml",
+              "ToolTip": "D:\\C#\\Bookstore\\AddBook.xaml",
+              "RelativeToolTip": "AddBook.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-30T10:22:08.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Buyers.cs",
+              "DocumentMoniker": "D:\\C#\\Bookstore\\Models\\Buyers.cs",
+              "RelativeDocumentMoniker": "Models\\Buyers.cs",
+              "ToolTip": "D:\\C#\\Bookstore\\Models\\Buyers.cs",
+              "RelativeToolTip": "Models\\Buyers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T08:54:46.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\C#\\Bookstore\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\C#\\Bookstore\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T11:47:26.83Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
